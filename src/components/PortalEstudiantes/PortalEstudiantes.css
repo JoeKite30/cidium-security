@@ -1,0 +1,64 @@
+.portal {
+  background-color: #1f2937;
+  color: white;
+  padding: 4rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portal h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 80rem;
+}
+
+.curso {
+  background-color: #111827;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.curso h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.curso p {
+  color: #d1d5db;
+  margin-bottom: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #374151;
+  height: 1rem;
+  border-radius: 9999px;
+}
+
+.progress {
+  height: 1rem;
+  border-radius: 9999px;
+}
+
+.progress-text {
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  color: #e5e7eb;
+}
+
+@media (min-width: 768px) {
+  .portal-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
